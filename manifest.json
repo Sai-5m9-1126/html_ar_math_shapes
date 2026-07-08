@@ -1,0 +1,19 @@
+{
+  "name": "ShapeLab AR – Teacher App",
+  "short_name": "ShapeLab AR",
+  "description": "Interactive AR teaching tool for area, perimeter & composite shapes using QR codes on real classroom objects.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0a1e",
+  "theme_color": "#6d28d9",
+  "categories": ["education", "utilities"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='96' fill='%236d28d9'/><text x='256' y='340' font-size='280' text-anchor='middle' fill='white'>🧊</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
